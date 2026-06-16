@@ -1,6 +1,5 @@
 # terraform-rg
 
 <br>
-We create two branch. split main branch into two sub branch
-1- sub-branch-1
-2- sub-branch-2
+We create one branch. split main branch into one sub branch
+1- feature-vnet
